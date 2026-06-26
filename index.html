@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bob Esponja na Casa da Esquilo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="hero">
+      <div class="hero-background"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Bob Esponja e seus amigos</h1>
+        <p>Uma aventura na casa da Esquilo, com muito sol e alegria.</p>
+        <button id="changeSceneButton">Mudar cenário</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="card-group">
+        <article class="card">
+          <div class="avatar avatar-sponge">
+            <img class="character-image" src="./bob_esponja_musculoso.png" alt="Bob Esponja" />
+          </div>
+          <h2>Bob Esponja</h2>
+          <p>O cozinheiro mais alegre do Siri Cascudo. Adora aventuras com Sandy e Patrick.</p>
+        </article>
+        <article class="card">
+          <div class="avatar avatar-patrick"></div>
+          <h2>Patrick</h2>
+          <p>O melhor amigo atrapalhado de Bob. Hoje ele veio visitar Sandy no treedome.</p>
+        </article>
+        <article class="card">
+          <div class="avatar avatar-sandy"></div>
+          <h2>Sandy Cheeks</h2>
+          <p>A cientista e amiga de todos. Ela resolveu convidar a turma para seu domo.</p>
+        </article>
+      </section>
+
+      <section class="scene" id="sceneSection">
+        <h2>Cena: Casa da Esquilo</h2>
+        <div class="scene-box">
+          <div class="tree-dome"></div>
+          <div class="bubble bubble-1"></div>
+          <div class="bubble bubble-2"></div>
+          <div class="bubble bubble-3"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

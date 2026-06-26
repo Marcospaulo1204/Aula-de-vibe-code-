@@ -1,0 +1,242 @@
+:root {
+  --bg: #b2f0ff;
+  --blue: #1f79d4;
+  --yellow: #f9dd2f;
+  --pink: #ff8fc4;
+  --green: #2d9a4f;
+  --brown: #7b5a1d;
+  --white: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at top, #c2f2ff 0%, #a0d8ff 40%, #7cc7f7 100%);
+  color: #1f304f;
+  min-height: 100vh;
+}
+
+.page-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)),
+    url("./bob_esponja_musculoso.png") center / cover no-repeat;
+  border-radius: 32px;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fce94f, #ffb347);
+  box-shadow: 0 24px 48px var(--shadow);
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  background-image: url("./bob_esponja.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center right;
+  opacity: 0.25;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.35), transparent 42%),
+    radial-gradient(circle at 75% 30%, rgba(255, 255, 255, 0.2), transparent 30%);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  padding: 32px;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  color: #2a3b7d;
+  margin-bottom: 18px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.hero p {
+  font-size: 1.12rem;
+  max-width: 720px;
+  margin: 0 auto 24px auto;
+  color: #2d3c69;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #ffffff, #ffe065);
+  color: #2a3b7d;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.main-content {
+  margin-top: 30px;
+}
+
+.card-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 18px 32px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.card h2 {
+  margin: 18px 0 10px;
+  color: #1f3d72;
+}
+
+.card p {
+  line-height: 1.7;
+  color: #3b4a6f;
+}
+
+.avatar {
+  width: 100%;
+  min-height: 180px;
+  border-radius: 22px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #fff 0%, rgba(255,255,255,0.92) 100%);
+}
+
+.avatar::before,
+.avatar::after {
+  content: '';
+  position: absolute;
+  border-radius: 999px;
+}
+
+.avatar-sponge {
+  background: radial-gradient(circle at top left, #fff87b 15%, #fdd41d 34%, #e6bc08 74%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-sponge::before {
+  width: 60px;
+  height: 160px;
+  left: 22px;
+  bottom: -16px;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.6), transparent 60%);
+}
+
+.character-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.avatar-patrick {
+  background: radial-gradient(circle at 15% 20%, #ffb1c9 0%, #ff7ba7 100%);
+}
+
+.avatar-patrick::before {
+  width: 46px;
+  height: 140px;
+  right: 26px;
+  top: 12px;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.4), transparent 58%);
+}
+
+.avatar-sandy {
+  background: radial-gradient(circle at 20% 25%, #fef7e4 0%, #e2c387 60%, #c79c57 100%);
+}
+
+.avatar-sandy::before {
+  width: 70px;
+  height: 70px;
+  right: 24px;
+  top: 18px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.scene {
+  margin-top: 32px;
+  padding: 24px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.08);
+}
+
+.scene h2 {
+  margin-bottom: 20px;
+  color: #2a3b7d;
+}
+
+.scene-box {
+  position: relative;
+  min-height: 320px;
+  border-radius: 30px;
+  background: radial-gradient(circle at top, #e0f7ff, #aee4ff 38%, #84c8ef 100%);
+  overflow: hidden;
+}
+
+.tree-dome {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 68%;
+  height: 80%;
+  transform: translateX(-50%);
+  border-radius: 50% 50% 10% 10%;
+  background: radial-gradient(circle at top, #d8f7e5, #92d3b8 60%, #5aa47b 100%);
+  box-shadow: inset 0 8px 40px rgba(0, 0, 0, 0.08);
+}
+
+.bubble {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  border: 2px solid rgba(255, 255, 255, 0.95);
+}
+
+.bubble-1 { top: 18%; left: 14%; }
+.bubble-2 { top: 10%; right: 16%; width: 88px; height: 88px; }
+.bubble-3 { top: 42%; left: 72%; width: 48px; height: 48px; }
+
+@media (max-width: 720px) {
+  .hero { min-height: 260px; }
+  .hero h1 { font-size: 2.4rem; }
+  .card { padding: 20px; }
+  .scene-box { min-height: 240px; }
+}
